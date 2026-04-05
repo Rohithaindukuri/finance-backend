@@ -171,7 +171,7 @@ You can test APIs using:
 
 ## 📎 Submission Details
 
-* GitHub Repository: `<your-link>`
+* GitHub Repository: `<https://github.com/Rohithaindukuri/finance-backend>`
 * API Base URL: `http://127.0.0.1:8000/api/`
 
 ---
