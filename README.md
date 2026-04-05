@@ -56,7 +56,7 @@ finance_backend/
 ### 1️⃣ Clone Repository
 
 ```
-git clone <your-repo-url>
+git clone <https://github.com/Rohithaindukuri/finance-backend>
 cd finance_backend
 ```
 
